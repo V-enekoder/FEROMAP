@@ -325,6 +325,12 @@ FEROMAP/
 
 ---
 
+## Trabajo de grado
+
+Documento final: [`docs/TFG-FEROMAP.pdf`](docs/TFG-FEROMAP.pdf) — *Sistema basado en inteligencia artificial para la optimización dinámica de rutas de recolección de desechos en la parroquia Unare, Ciudad Guayana, Estado Bolívar (2026)*.
+
+---
+
 ## Autores
 
 Victor Astudillo · Mariana Mora — Ingeniería en Informática, UNEG Puerto Ordaz
